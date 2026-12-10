@@ -84,13 +84,15 @@
 </head>
 <body>
 
-<header class="topbar">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar" id="top">
   <div class="wrap bar">
     <a class="brand" href="#top">
       <span class="brand-mark">W</span>
       <span class="brand-text"><b>Wiliheng Knives</b><i>Yangjiang &middot; China</i></span>
     </a>
-    <nav class="nav">
+    <nav class="nav" id="nav">
       <a href="#capabilities">Capabilities</a>
       <a href="#products">Products</a>
       <a href="/process/">Process</a>
@@ -102,10 +104,13 @@
       <a href="#contact">Contact</a>
     </nav>
     <a class="btn btn-sm" href="https://wa.me/8618124886695" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+    </button>
   </div>
 </header>
 
-<section class="hero" id="top">
+<section class="hero" id="content">
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">OEM / ODM manufacturer &middot; est. Yangjiang, Guangdong</p>
@@ -440,6 +445,24 @@
       <a href="/b2b/ru/" style="color:#a9bac9">Русский</a></p>
   </div>
 </footer>
+
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'),h=document.getElementById('top');
+  if(!t||!h)return;
+  function set(open){h.classList.toggle('open',open);t.setAttribute('aria-expanded',open?'true':'false');}
+  t.addEventListener('click',function(){set(!h.classList.contains('open'));});
+  document.addEventListener('click',function(e){
+    if(h.classList.contains('open')&&!h.contains(e.target))set(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&h.classList.contains('open')){set(false);t.focus();}
+  });
+  [].forEach.call(document.querySelectorAll('#nav a'),function(a){
+    a.addEventListener('click',function(){set(false);});
+  });
+})();
+</script>
 
 </body>
 </html>

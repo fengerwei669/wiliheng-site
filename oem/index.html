@@ -129,19 +129,25 @@ pre.spec{margin:14px 0 0;padding:14px;background:var(--soft);border:1px solid va
 </head>
 <body>
 
-<header class="topbar">
+<a class="skip" href="#content">Skip to content</a>
+
+
+<header class="topbar" id="top">
   <div class="wrap bar">
     <a class="brand" href="../index.html">
       <span class="brand-mark">W</span>
       <span class="brand-text"><b>Wiliheng Knives</b><i>Yangjiang, China · since 2018</i></span>
     </a>
-    <nav class="nav">
+    <nav class="nav" id="nav">
       <a href="../index.html">Home</a>
       <a href="../index.html#capabilities">Capabilities</a>
       <a href="../index.html#contact">Contact</a>
       <a href="https://wa.me/8618124886695">WhatsApp</a>
     </nav>
-  </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+    </button>  </div>
 </header>
 
 <header class="lead">
@@ -154,7 +160,7 @@ pre.spec{margin:14px 0 0;padding:14px;background:var(--soft);border:1px solid va
   </div>
 </header>
 
-<main class="wrap">
+<main id="content" class="wrap">
   <div class="cfg">
 
     <!-- ============ 预览区 ============ -->
@@ -689,5 +695,23 @@ pre.spec{margin:14px 0 0;padding:14px;background:var(--soft);border:1px solid va
   sync();
 })();
 </script>
+<script>
+(function(){
+  var t=document.querySelector('.topbar .nav-toggle'),h=document.querySelector('.topbar');
+  if(!t||!h)return;
+  function set(open){h.classList.toggle('open',open);t.setAttribute('aria-expanded',open?'true':'false');}
+  t.addEventListener('click',function(){set(!h.classList.contains('open'));});
+  document.addEventListener('click',function(e){
+    if(h.classList.contains('open')&&!h.contains(e.target))set(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&h.classList.contains('open')){set(false);t.focus();}
+  });
+  [].forEach.call(document.querySelectorAll('.topbar .nav a'),function(a){
+    a.addEventListener('click',function(){set(false);});
+  });
+})();
+</script>
+
 </body>
 </html>
