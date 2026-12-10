@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://wiliheng.com/">
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Wiliheng", "url": "https://wiliheng.com/", "foundingDate": "2018", "description": "", "address": {"@type": "PostalAddress", "streetAddress": "Factory No. 2, Middle Section of Yudong Ninth Road, Yangdong Industrial Park", "addressLocality": "Yangjiang", "addressRegion": "Guangdong", "addressCountry": "CN"}, "areaServed": ["es", "fr", "it", "pt", "nl", "sv", "cs", "de-ware", "id", "th", "pl", "ru", "ar", "tr", "ro", "de"], "alternateName": "Wiliheng Kitchen & Tableware", "knowsLanguage": ["ar", "cs", "de", "en", "es", "fr", "id", "it", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "sales@wiliheng.com", "availableLanguage": ["ar", "cs", "de", "en", "es", "fr", "id", "it", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr"]}], "sameAs": ["https://wiliheng.com/", "https://wiliheng.com/b2b/"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Wiliheng", "inLanguage": "de", "url": "https://wiliheng.com/ad/de-ware/", "dateModified": "2026-12-09", "isPartOf": {"@type": "WebSite", "url": "https://wiliheng.com/", "name": "Wiliheng"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Wiliheng", "url": "https://wiliheng.com/", "foundingDate": "2018", "description": "", "address": {"@type": "PostalAddress", "streetAddress": "Factory No. 2, Middle Section of Yudong Ninth Road, Yangdong Industrial Park", "addressLocality": "Yangjiang", "addressRegion": "Guangdong", "addressCountry": "CN"}, "areaServed": ["es", "fr", "it", "pt", "nl", "sv", "cs", "de-ware", "id", "th", "pl", "ru", "ar", "tr", "ro", "de"], "alternateName": "Wiliheng Kitchen & Tableware", "knowsLanguage": ["ar", "cs", "de", "en", "es", "fr", "id", "it", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "sales@wiliheng.com", "availableLanguage": ["ar", "cs", "de", "en", "es", "fr", "id", "it", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr"]}], "sameAs": ["https://wiliheng.com/", "https://wiliheng.com/b2b/"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Wiliheng", "inLanguage": "de", "url": "https://wiliheng.com/ad/de-ware/", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "url": "https://wiliheng.com/", "name": "Wiliheng"}}</script>
 <meta property="og:title" content="Großhandel Küche & Tischwaren — Fabrik seit 2018">
 <meta property="og:description" content="Küchenscheren, Schäler, Schneidebretter, Silikonmatten und Geschirr 304 aus eigener Fabrik in Yangjiang. MOQ 500 pro Modell, OEM unter Ihrer Marke.">
 <meta property="og:type" content="website">
@@ -52,8 +52,93 @@
  @media (min-width:900px){.wa-float{width:52px;height:52px;right:22px;bottom:22px}}
  /* 欧盟同意条出现时把悬浮 WhatsApp 抬高，别被盖住（2026-10-13） */
  body.consent-open .wa-float{bottom:104px}
-</style>
+ </style>
+ <style>/* =========================================================
+   广告落地页 · Apple HIG 排版层（2026-12-10）
+   原则：保留按市场区分的深色主视觉与高对比 CTA（广告创意一致性 + 转化），
+   只重做字体层级、留白节奏、圆角、控件与焦点态。
+   由 build_landing_ads.py 内联注入（在原始样式之后 → 同权重后者生效）。
+   ========================================================= */
+:root{
+  --a-font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",
+           "PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+  --a-ink:#1d1d1f; --a-muted:#6e6e73; --a-line:rgba(0,0,0,.10); --a-hair:#e8e8ed; --a-soft:#f5f5f7;
+  --a-ease:cubic-bezier(.32,.72,0,1);
+}
+body{font:16.5px/1.6 var(--a-font);color:var(--a-ink);letter-spacing:-.003em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{max-width:1080px;padding:0 24px}
+h1,h2{text-wrap:balance}
+h1{font-size:clamp(28px,4.6vw,46px);line-height:1.08;letter-spacing:-.022em;font-weight:600;margin:0 0 18px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.018em;font-weight:600;margin:0 0 10px}
+h3{font-size:17px;line-height:1.4;letter-spacing:-.01em;font-weight:600}
 
+/* 主视觉：加高留白，正文提到 18px */
+.hero{padding:72px 0 56px}
+.lede{font-size:18px;line-height:1.55;color:rgba(255,255,255,.74);max-width:620px;margin:0 0 26px}
+
+/* 按钮：胶囊形，移动优先的 44px 触摸高度 */
+.btn,button[type=submit]{border-radius:980px;font-weight:600;letter-spacing:-.01em;
+  transition:transform .14s var(--a-ease),opacity .2s var(--a-ease),background .2s var(--a-ease)}
+.btn{padding:14px 26px;font-size:15px;min-height:46px}
+.btn:hover{opacity:.92}
+.btn:active,button[type=submit]:active{transform:scale(.975)}
+.btn.ghost{border-color:rgba(255,255,255,.30);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.10);opacity:1}
+
+/* 特性胶囊 */
+.chips{gap:10px;margin:22px 0 0}
+.chips li{font-size:13px;padding:7px 14px}
+
+/* 区块节奏 */
+section{padding:72px 0}
+.sub{font-size:17px;line-height:1.55;color:var(--a-muted);max-width:720px}
+.grid{gap:20px}
+.card{border:1px solid var(--a-line);border-radius:18px;padding:22px}
+.card b{font-size:16px;letter-spacing:-.01em;margin-bottom:8px}
+.card b + *{font-size:15px;line-height:1.55;color:#4a5560}
+
+/* 表单：更安静的边框 + 3px 焦点环 */
+form#enq{gap:12px}
+input,select,textarea{padding:14px 16px;border:1px solid #d2d2d7;border-radius:12px;font-size:16px;
+  transition:border-color .15s var(--a-ease),box-shadow .15s var(--a-ease)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#1d1d1f;
+  box-shadow:0 0 0 3px rgba(29,29,31,.12)}
+::placeholder{color:#8a8a8f;opacity:1}
+button[type=submit]{padding:15px 28px;font-size:15.5px;min-height:48px}
+button[type=submit]:hover{opacity:.92}
+
+/* 简介块 / 车间能力 / FAQ / 页脚 */
+.answer{border-radius:16px;padding:20px 22px;font-size:16px;line-height:1.7;background:var(--a-soft)}
+.cnc-sec{background:var(--a-soft);border-top:1px solid var(--a-line);border-bottom:1px solid var(--a-line);
+  padding:56px 0}
+.cnc-sec h2{font-size:clamp(22px,2.6vw,28px)}
+.cnc-sec .sub{font-size:16px;color:#4a5560}
+.cnc-list{gap:12px;margin:20px 0 0}
+.cnc-list li{border:1px solid var(--a-line);border-radius:14px;padding:16px 18px;font-size:15px;line-height:1.6}
+.faq{padding:64px 0 8px}
+.faq h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 18px}
+.faq h3{font-size:17px;margin:24px 0 6px}
+.faq p{font-size:16px;line-height:1.65;color:#4a5560}
+.updated,.studio{color:var(--a-muted);font-size:13px}
+footer{border-top:1px solid var(--a-line);color:var(--a-muted);font-size:13.5px;padding:28px 0 44px}
+
+/* 悬浮 WhatsApp：阴影收敛，圆角保持 */
+.wa-float{box-shadow:0 8px 24px rgba(0,0,0,.18)}
+
+/* 无障碍 */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,
+textarea:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width:760px){
+  .hero{padding:52px 0 40px}
+  section{padding:52px 0}
+  .faq{padding:48px 0 8px}
+  .wrap{padding:0 20px}
+}
+</style>
+ 
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17434685893"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -108,7 +193,7 @@ gtag('config','AW-17434685893');
   </div>
 </div></section>
 
-<section class="faq"><div class="wrap"><h2>Häufige Fragen</h2><h3>Wie hoch ist die Mindestbestellmenge?</h3><p>500 Stück pro Modell. Für Lagerware sind kleinere Mengen möglich — fragen Sie die verfügbaren Modelle an.</p><h3>Wie schnell bekomme ich Muster?</h3><p>In der Regel innerhalb einer Woche nach Bestätigung der Spezifikation.</p><h3>Können Sie unter unserer Marke fertigen?</h3><p>Ja — OEM/ODM mit Ihrem Logo, Ihrer Verpackung und Ihren Barcodes.</p><h3>Wie lange dauert die Lieferung bei Lagerware und bei Private Label?</h3><p>Lagerware ist in der Regel in 20–30 Tagen versandbereit. Bei Private Label mit Ihrem Logo und Ihrer Verpackung rechnen wir mit 30–45 Tagen nach Freigabe. Nennen Sie uns Modelle und Zielort, dann bestätigen wir den Termin.</p><h3>Welche Zahlungsbedingungen gelten für die erste Bestellung?</h3><p>Üblicherweise 30 % Anzahlung und 70 % vor Versand. Die genauen Konditionen stimmen wir nach Musterfreigabe ab; das Angebot senden wir an Werktagen in der Regel innerhalb von 24 Stunden.</p><h3>Können wir verschiedene Artikel in einer Bestellung mischen?</h3><p>Ja — bei gemischten Sortimenten zählt die Gesamtmenge, die Mindestbestellmenge liegt bei 500 Stück pro Modell. Nennen Sie uns Modelle und Zielort, dann erhalten Sie an Werktagen in der Regel innerhalb von 24 Stunden ein Angebot.</p><h3>Welche Verpackungsvarianten bieten Sie für den Einzelhandel an?</h3><p>Wir liefern farbige Faltschachteln, Blister und Schutzumschläge sowie exportfertige Umkartons. Für Private Label stimmen wir Logo und Verpackung vor Produktionsfreigabe ab; die Lieferzeit beträgt danach 30–45 Tage.</p><h3>Können wir vor der ersten Bestellung einen Fabrikrundgang per Video erhalten?</h3><p>Ja. Wir zeigen Ihnen unseren Betrieb in Yangjiang in einem 15–20-minütigen Video; den Termin bestätigen wir in der Regel innerhalb von 1–2 Werktagen nach Ihrer Anfrage. Nennen Sie uns die gewünschten Produktgruppen, dann stimmen wir den Ablauf ab.</p><h3>Wie schnell erhalten wir ein Angebot für unsere erste Anfrage?</h3><p>In der Regel innerhalb von 24 Stunden an Werktagen. Nennen Sie uns Modelle, Mengen und Zielort; bei gemischten Sortimenten zählt die Gesamtmenge für die Mindestbestellmenge von 500 Stück pro Modell.</p><p class="updated">Updated: 2026-12-09</p></div></section>
+<section class="faq"><div class="wrap"><h2>Häufige Fragen</h2><h3>Wie hoch ist die Mindestbestellmenge?</h3><p>500 Stück pro Modell. Für Lagerware sind kleinere Mengen möglich — fragen Sie die verfügbaren Modelle an.</p><h3>Wie schnell bekomme ich Muster?</h3><p>In der Regel innerhalb einer Woche nach Bestätigung der Spezifikation.</p><h3>Können Sie unter unserer Marke fertigen?</h3><p>Ja — OEM/ODM mit Ihrem Logo, Ihrer Verpackung und Ihren Barcodes.</p><h3>Wie lange dauert die Lieferung bei Lagerware und bei Private Label?</h3><p>Lagerware ist in der Regel in 20–30 Tagen versandbereit. Bei Private Label mit Ihrem Logo und Ihrer Verpackung rechnen wir mit 30–45 Tagen nach Freigabe. Nennen Sie uns Modelle und Zielort, dann bestätigen wir den Termin.</p><h3>Welche Zahlungsbedingungen gelten für die erste Bestellung?</h3><p>Üblicherweise 30 % Anzahlung und 70 % vor Versand. Die genauen Konditionen stimmen wir nach Musterfreigabe ab; das Angebot senden wir an Werktagen in der Regel innerhalb von 24 Stunden.</p><h3>Können wir verschiedene Artikel in einer Bestellung mischen?</h3><p>Ja — bei gemischten Sortimenten zählt die Gesamtmenge, die Mindestbestellmenge liegt bei 500 Stück pro Modell. Nennen Sie uns Modelle und Zielort, dann erhalten Sie an Werktagen in der Regel innerhalb von 24 Stunden ein Angebot.</p><h3>Welche Verpackungsvarianten bieten Sie für den Einzelhandel an?</h3><p>Wir liefern farbige Faltschachteln, Blister und Schutzumschläge sowie exportfertige Umkartons. Für Private Label stimmen wir Logo und Verpackung vor Produktionsfreigabe ab; die Lieferzeit beträgt danach 30–45 Tage.</p><h3>Können wir vor der ersten Bestellung einen Fabrikrundgang per Video erhalten?</h3><p>Ja. Wir zeigen Ihnen unseren Betrieb in Yangjiang in einem 15–20-minütigen Video; den Termin bestätigen wir in der Regel innerhalb von 1–2 Werktagen nach Ihrer Anfrage. Nennen Sie uns die gewünschten Produktgruppen, dann stimmen wir den Ablauf ab.</p><h3>Wie schnell erhalten wir ein Angebot für unsere erste Anfrage?</h3><p>In der Regel innerhalb von 24 Stunden an Werktagen. Nennen Sie uns Modelle, Mengen und Zielort; bei gemischten Sortimenten zählt die Gesamtmenge für die Mindestbestellmenge von 500 Stück pro Modell.</p><p class="updated">Updated: 2026-12-11</p></div></section>
 
 <section><div class="wrap">
   <h2>Angebot anfordern</h2><p class="sub">Nennen Sie uns Linie und Menge — Preise und Modelle innerhalb von 24 Stunden.</p>
