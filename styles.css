@@ -81,6 +81,7 @@ p{margin:0 0 12px}
 /* 区块 */
 section{padding:84px 0}
 .band{background:var(--soft)}
+.ship{max-width:78ch;margin-top:10px}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;
   transition:transform .18s var(--ease)}
