@@ -82,6 +82,7 @@ p{margin:0 0 12px}
 section{padding:84px 0}
 .band{background:var(--soft)}
 .ship{max-width:78ch;margin-top:10px}
+.lead-intro{max-width:82ch;margin:10px 0 14px;color:#3a4552}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;
   transition:transform .18s var(--ease)}
