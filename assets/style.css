@@ -547,3 +547,8 @@ html[dir="rtl"] .crumbs ol { flex-direction: row-reverse; }
 }
 h1,h2,h3,h4{ text-wrap: balance; }
 p,li,blockquote{ text-wrap: pretty; }
+
+/* GEO Q&A blocks (2026-12-23): h3 question + p answer, one citable block each */
+.qa .qa-i{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:var(--sp-4) var(--sp-5)}
+.qa .qa-i h3{margin:0 0 var(--sp-2);font-size:var(--fs-md);font-weight:650;line-height:1.4}
+.qa .qa-i p{margin:0;color:var(--ink-2);font-size:var(--fs-md);line-height:1.62}
