@@ -540,3 +540,10 @@ html[dir="rtl"] .nav { margin-left: 0; margin-right: auto; }
 html[dir="rtl"] .crumbs li:not(:last-child)::after { margin-left: 0; margin-right: var(--sp-2); }
 html[dir="rtl"] table.spec th, html[dir="rtl"] table.spec td { text-align: right; }
 html[dir="rtl"] .crumbs ol { flex-direction: row-reverse; }
+
+/* 2026-12-25 跨页过渡 + 换行（与主站 styles.css 保持一致） */
+@media (prefers-reduced-motion: no-preference){
+  @view-transition{ navigation: auto; }
+}
+h1,h2,h3,h4{ text-wrap: balance; }
+p,li,blockquote{ text-wrap: pretty; }

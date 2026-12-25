@@ -219,3 +219,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .vid{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
 .vid video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#0d1520}
 .vid figcaption{font-size:13px;color:var(--muted);padding:10px 14px}
+
+/* ── 2026-12-25（Modern Web Guidance）──
+   1) 跨页平滑过渡：同源导航由浏览器做淡入淡出，不支持的浏览器照旧瞬时跳转（渐进增强）。
+   2) 标题/正文换行：balance 让标题两行等长，pretty 避免段尾只剩一个词。
+   3) 首页图库（10 组 94 张卡）在首屏之外：content-visibility 让浏览器跳过屏幕外渲染，
+      contain-intrinsic-size 给占位高度，避免滚动条跳动。 */
+@media (prefers-reduced-motion: no-preference){
+  @view-transition{ navigation: auto; }
+}
+h1,h2,h3,h4{ text-wrap: balance; }
+p,li,blockquote{ text-wrap: pretty; }
+.pgroup{ content-visibility: auto; contain-intrinsic-size: auto none auto 420px; }
