@@ -26,7 +26,7 @@ h2{font-size:clamp(24px,3vw,36px);line-height:1.12;margin:0 0 10px;letter-spacin
 h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.01em;font-weight:600}
 h4{margin:0 0 4px;font-size:16px;font-weight:600;letter-spacing:-.008em}
 p{margin:0 0 12px}
-.sub{color:var(--muted);max-width:70ch;font-size:17px;line-height:1.55}
+.sub{color:#4a5560;max-width:68ch;font-size:17px;line-height:1.62}
 .fine{font-size:13px;color:var(--muted)}
 .eyebrow{margin:0 0 12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
   color:var(--teal);font-weight:600}
@@ -63,8 +63,8 @@ p{margin:0 0 12px}
 
 /* Hero */
 .hero{padding:84px 0 68px;background:#fff;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:start}
-.lede{font-size:19px;line-height:1.5;color:#3a4552;max-width:56ch;letter-spacing:-.01em}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.lede{font-size:17.5px;line-height:1.6;color:#33383e;max-width:64ch;letter-spacing:-.008em}
 .cta-row{margin:28px 0 12px}
 .hero-card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;
   box-shadow:none}
@@ -79,10 +79,10 @@ p{margin:0 0 12px}
 .stats dd{margin:4px 0 0;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 
 /* 区块 */
-section{padding:84px 0}
+section{padding:72px 0}
 .band{background:var(--soft)}
-.ship{max-width:78ch;margin-top:10px}
-.lead-intro{max-width:82ch;margin:10px 0 14px;color:#3a4552}
+.ship{max-width:70ch;margin-top:10px}
+.lead-intro{max-width:70ch;margin:10px 0 14px;color:#3a4552}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;
   transition:transform .18s var(--ease)}
@@ -102,9 +102,13 @@ section{padding:84px 0}
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-sm);margin-top:18px;
   background:#fff}
 table{border-collapse:collapse;width:100%;min-width:720px;font-size:14px}
-th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--hair);white-space:nowrap}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--hair)}
+/* 表头不折行；单元格允许折行 —— 8 列全在容器里，桌面上不再要横向滚动才能看到
+   Net wt / Packing / MOQ（2026-12-28：之前 td 也 nowrap，表格被撑宽，右边三列被裁掉）。 */
 th{background:transparent;color:var(--muted);font-size:11.5px;text-transform:uppercase;
-  letter-spacing:.06em;font-weight:600}
+  letter-spacing:.06em;font-weight:600;white-space:nowrap}
+td{white-space:normal}
+td:first-child{white-space:nowrap;font-weight:600}
 tbody tr:hover td{background:#fafafa}
 tbody tr:last-child td{border-bottom:0}
 
@@ -117,7 +121,10 @@ tbody tr:last-child td{border-bottom:0}
 
 /* 联系 */
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:36px;border:1px solid var(--line);
-  border-radius:var(--r);padding:32px;background:var(--soft)}
+  border-radius:var(--r);padding:32px;background:var(--soft);align-items:center}
+/* 联系段那 150 词的"可引用答案"原来塞在卡片左栏，把左栏拉高、右边 CTA 孤零零一块；
+   2026-12-28 挪到卡片下方，单独一段 70ch，长短平衡 */
+.contact-answer{max-width:70ch;margin:22px 0 0;font-size:16px;line-height:1.62}
 .contact-list{list-style:none;padding:0;margin:16px 0 0}
 .contact-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
 .contact-list li:last-child{border-bottom:0}
@@ -126,16 +133,27 @@ tbody tr:last-child td{border-bottom:0}
 .contact-cta .big{font-size:22px;font-weight:600;letter-spacing:-.015em;margin:0 0 16px;line-height:1.3}
 .contact-cta .btn{display:flex;text-align:center;margin-bottom:10px}
 
-/* 产品图库 */
-.pgroup{margin-top:26px}
-.pgroup h4{margin:0 0 12px;font-size:16px;color:var(--teal)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:16px}
+/* 产品图库：按品类折叠（每组一个 <details>），94 张图不再一次铺满整页 */
+.pgroup{margin-top:12px;border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;overflow:hidden}
+.pgroup summary{display:flex;align-items:center;gap:12px;padding:15px 18px;cursor:pointer;
+  list-style:none;font-weight:600;font-size:16px;color:var(--ink);letter-spacing:-.008em}
+.pgroup summary::-webkit-details-marker{display:none}
+.pgroup summary::after{content:"";flex:none;width:8px;height:8px;margin-left:2px;
+  border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);
+  transform:rotate(45deg) translateY(-2px);transition:transform .2s var(--ease)}
+.pgroup[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.pgroup summary:hover{background:var(--soft)}
+.pg-count{margin-left:auto;flex:none;white-space:nowrap;font-weight:400;font-size:13px;
+  color:var(--muted);font-variant-numeric:tabular-nums}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;
+  padding:2px 18px 18px}
 .pcard{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;background:#fff;
   min-width:0;margin:0}
 .pcard .ph{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#fff}
 .pcard .ph img{display:block;max-width:100%;max-height:100%}
-.pcard span{display:block;padding:10px 12px;border-top:1px solid var(--hair);
-  font-size:12.5px;line-height:1.35;color:var(--muted)}
+.pcard span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  overflow:hidden;padding:9px 12px;border-top:1px solid var(--hair);
+  font-size:12.5px;line-height:1.35;color:var(--muted);min-height:52px}
 
 /* 常见问题 */
 .faq{display:grid;gap:12px;margin-top:22px;max-width:900px}
@@ -206,12 +224,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .wrap{padding:0 20px}
   section{padding:48px 0}
   .lede{font-size:17px}
-  /* 主站图库卡片：手机上一行一个，图片固定成方形缩略图。
+  /* 主站图库卡片：手机上一行一个，改成横向卡片（88px 缩略图 + 说明），
+     原来只写了 flex-direction:row 却没给 display:flex，图片仍按正方形占满整行
+     （2026-12-28 修正）。
      不用 aspect-ratio —— Safari 对 flex 子项里 aspect-ratio 的计算和 Chromium 不同，
      手机端会出现"图被拉长"（2026-10-05 苹果浏览器实测反馈）。 */
-  .pcard{flex-direction:row;align-items:flex-start;gap:12px}
-  .pcard .ph{width:104px;height:104px;flex:0 0 104px;aspect-ratio:auto;margin-bottom:0}
+  .gallery{gap:10px;padding:2px 12px 14px}
+  .pcard{display:flex;align-items:center;gap:12px;padding:10px 12px}
+  .pcard .ph{width:88px;height:88px;flex:0 0 88px;aspect-ratio:auto;margin-bottom:0}
   .pcard .ph img{width:100%;height:100%;object-fit:contain}
+  .pcard span{border-top:0;padding:0;min-height:0;font-size:13px;line-height:1.4}
 }
 
 /* 车间视频（/process/ 每道工序一段，2026-11 新增） */
@@ -223,11 +245,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* ── 2026-12-25（Modern Web Guidance）──
    1) 跨页平滑过渡：同源导航由浏览器做淡入淡出，不支持的浏览器照旧瞬时跳转（渐进增强）。
    2) 标题/正文换行：balance 让标题两行等长，pretty 避免段尾只剩一个词。
-   3) 首页图库（10 组 94 张卡）在首屏之外：content-visibility 让浏览器跳过屏幕外渲染，
-      contain-intrinsic-size 给占位高度，避免滚动条跳动。 */
+   （2026-12-28：图库改成 <details> 折叠后，组内图片默认不渲染，原来那条
+     .pgroup content-visibility 不再需要，去掉以免折叠态占位高度异常。） */
 @media (prefers-reduced-motion: no-preference){
   @view-transition{ navigation: auto; }
 }
 h1,h2,h3,h4{ text-wrap: balance; }
 p,li,blockquote{ text-wrap: pretty; }
-.pgroup{ content-visibility: auto; contain-intrinsic-size: auto none auto 420px; }
