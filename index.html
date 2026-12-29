@@ -136,10 +136,10 @@
 <header class="topbar" id="top">
   <div class="wrap bar">
     <a class="brand" href="#top">
-      <span class="brand-mark">W</span>
+      <span class="brand-mark" aria-hidden="true">W</span>
       <span class="brand-text"><b>Wiliheng Knives</b><i>Yangjiang &middot; China</i></span>
     </a>
-    <nav class="nav" id="nav">
+    <nav class="nav" id="nav" aria-label="Primary">
       <a href="#capabilities">Capabilities</a>
       <a href="#products">Products</a>
       <a href="/process/">Process</a>
@@ -157,12 +157,57 @@
   </div>
 </header>
 
-<section class="hero" id="content">
+<main id="content">
+
+<section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">OEM / ODM manufacturer &middot; est. Yangjiang, Guangdong</p>
-      <h1>Wholesale knives, cutlery and kitchenware — made in our own factory.</h1>
-      <p class="answer lede">Yangjiang Wiliheng Knives Co., Ltd (Wiliheng) is an OEM/ODM manufacturer in Yangjiang,
+    <div class="hero-copy">
+      <p class="eyebrow">OEM / ODM manufacturer &middot; Yangjiang, Guangdong &middot; since 2018</p>
+      <h1>Wholesale knives, cutlery and kitchenware &mdash; made in our own factory.</h1>
+      <p class="lede">We manufacture folding and kitchen knives, kitchen tools and housewares &mdash; plus silicone
+        and 304 tableware &mdash; for importers, distributors and private-label brands. Blanking, heat
+        treatment, grinding, CNC and assembly all run under one roof, so your spec, your logo and
+        your lead time stay under our control.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Get wholesale pricing</a>
+        <a class="btn ghost" href="Wiliheng-Knives-Line-Card.pdf" download>Download line card (PDF, 89&nbsp;KB)</a>
+      </div>
+      <p class="fine">Trade supply only &middot; MOQ from 500 pcs &middot; trial orders accepted
+        &middot; reply within 24 hours</p>
+    </div>
+    <figure class="hero-media">
+      <img src="assets/hero-1200.jpg"
+           srcset="assets/hero-800.jpg 800w, assets/hero-1200.jpg 1200w, assets/hero.jpg 1600w"
+           sizes="(max-width: 900px) 92vw, 48vw"
+           width="1600" height="900" fetchpriority="high" decoding="async"
+           alt="Operator running a CNC machining centre at the Wiliheng factory in Yangjiang"
+           onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'img-ph',textContent:'Factory photo'}))">
+    </figure>
+  </div>
+</section>
+
+<div class="statband">
+  <dl class="wrap statband-inner">
+    <div><dt>51</dt><dd>active models</dd></div>
+    <div><dt>40</dt><dd>machines on site</dd></div>
+    <div><dt>20</dt><dd>CNC machining centres</dd></div>
+    <div><dt>43</dt><dd>in-house processes</dd></div>
+  </dl>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-head">
+      <p class="eyebrow">The factory</p>
+      <h2>One plant, 43 recorded steps &mdash; nothing subcontracted.</h2>
+      <p class="sub">Manufacturing in Yangjiang since 2018.</p>
+      <ul class="linklist">
+        <li><a href="/process/">43 process steps</a></li>
+        <li><a href="/steels/">Steel grades &amp; hardness</a></li>
+      </ul>
+    </div>
+    <div class="about-body">
+      <p class="answer">Yangjiang Wiliheng Knives Co., Ltd (Wiliheng) is an OEM/ODM manufacturer in Yangjiang,
         Guangdong, making knives and kitchenware since 2018. The range covers folding knives, kitchen
         knives, kitchen tools, shears, silicone mats and 304 tableware. Production stays in one plant
         across 43 recorded process steps and 40 machines. The equipment list includes
@@ -174,43 +219,23 @@
         on working days, priced FOB. Buyers can visit the plant or arrange a third-party inspection
         before an order is placed. The catalogue lists 51 active models with steel, hardness and
         packing data.</p>
-      <div class="cta-row">
-        <a class="btn" href="#contact">Get wholesale pricing</a>
-        <a class="btn ghost" href="Wiliheng-Product-Catalogue.pdf" download>Download the product catalogue (PDF)</a>
+      <div class="chiprow" aria-label="Steel grades in production">
+        <span class="chip-label">Steels in production</span>
+        <span class="chip">5Cr15MoV</span><span class="chip">420J2</span><span class="chip">9Cr18MoV</span>
+        <span class="chip">440C</span><span class="chip">14C28N</span><span class="chip">D2</span>
       </div>
-      <p class="fine">Trade supply only &middot; MOQ from 500 pcs &middot; trial orders accepted
-        &middot; reply within 24 hours</p>
-    </div>
-    <div class="hero-card">
-      <img src="assets/hero-1200.jpg"
-           srcset="assets/hero-800.jpg 800w, assets/hero-1200.jpg 1200w, assets/hero.jpg 1600w"
-           sizes="(max-width: 640px) 92vw, (max-width: 1000px) 60vw, 700px"
-           width="1600" height="900" fetchpriority="high" decoding="async"
-           alt="Operator running a CNC machining centre at the Wiliheng factory in Yangjiang"
-           onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'img-ph',textContent:'Product photo'}))">
-      <dl class="stats">
-        <div><dt>51</dt><dd>active models</dd></div>
-        <div><dt>40</dt><dd>machines on site</dd></div>
-        <div><dt>20</dt><dd>CNC machining centres</dd></div>
-        <div><dt>43</dt><dd>in-house processes</dd></div>
-      </dl>
     </div>
   </div>
 </section>
 
 <section class="band" id="capabilities">
   <div class="wrap">
-    <h2>What we do in-house</h2>
-    <p class="sub">Yangjiang Wiliheng Knives Co., Ltd is a knife factory that keeps every step deciding how a knife feels and lasts
-inside its own plant in Yangjiang, Guangdong. 40 machines run on site, including 20 CNC
-machining centres, 10 water grinders, 5 vertical grinders, 2 annealing and 2
-tempering furnaces, and a Rockwell hardness tester. Blades are blanked, heat treated, ground, machined,
-finished, assembled and inspected under one roof across 43 recorded process steps. Heat treatment is
-annealed and tempered in-house and hardness is verified per batch. No subcontracted workshop sits between the
-buyer and the production line. The same plant makes folding knives, kitchen knives, shears, kitchen tools,
-silicone mats and 304 tableware. Manufacturing has run in Yangjiang since 2018. Visitors and third-party
-inspectors are welcome at the plant. Buyers can audit the process step by step on the /process/ page, which
-lists all 43 steps and what is recorded at each.</p>
+    <div class="section-head">
+      <p class="eyebrow">In-house</p>
+      <h2>What we do in-house</h2>
+      <p class="sub">40 machines on site &mdash; 20 of them CNC &mdash; and every step that decides how a knife feels
+        and lasts is done by us. No subcontracted workshops, no third party between you and the line.</p>
+    </div>
     <div class="cards3">
       <div class="card">
         <h3>Blades &amp; heat treatment</h3>
@@ -242,47 +267,122 @@ lists all 43 steps and what is recorded at each.</p>
           low-volume trial runs.</p>
       </div>
     </div>
+    <details class="more">
+      <summary>Read the full in-house process description</summary>
+      <p class="answer">Yangjiang Wiliheng Knives Co., Ltd is a knife factory that keeps every step deciding how a knife feels and lasts
+inside its own plant in Yangjiang, Guangdong. 40 machines run on site, including 20 CNC
+machining centres, 10 water grinders, 5 vertical grinders, 2 annealing and 2
+tempering furnaces, and a Rockwell hardness tester. Blades are blanked, heat treated, ground, machined,
+finished, assembled and inspected under one roof across 43 recorded process steps. Heat treatment is
+annealed and tempered in-house and hardness is verified per batch. No subcontracted workshop sits between the
+buyer and the production line. The same plant makes folding knives, kitchen knives, shears, kitchen tools,
+silicone mats and 304 tableware. Manufacturing has run in Yangjiang since 2018. Visitors and third-party
+inspectors are welcome at the plant. Buyers can audit the process step by step on the /process/ page, which
+lists all 43 steps and what is recorded at each.</p>
+      <p class="more-link"><a href="/process/">See all 43 process steps &rarr;</a></p>
+    </details>
   </div>
 </section>
 
 <section class="wrap" id="products">
-  <h2>Product range</h2>
-  <p class="sub">51 active models across the categories below. Full specification sheets are
-    available on request.</p>
-  <div class="cats"><div class="cat"><span class="n">24 models</span><h4>Folding knives</h4><p>Liner lock and frame lock folding knives in G10 or wood</p><code>001 &middot; A010 &middot; A011 &middot; A012 &middot; A013 &middot; A014 &hellip;</code></div>
-    <div class="cat"><span class="n">3 models</span><h4>Fixed-blade knives</h4><p>Fixed-blade utility and kitchen designs</p><code>A028 &middot; KH-002 &middot; KH-004</code></div>
-    <div class="cat"><span class="n">5 models</span><h4>Kitchen knives</h4><p>Chef, santoku, utility and paring knives in 5Cr15MoV / 440C</p><code>A036 &middot; A037 &middot; A038 &middot; A057 &middot; KH-003</code></div>
-    <div class="cat"><span class="n">3 models</span><h4>Shears &amp; scissors</h4><p>German-type kitchen shears and poultry shears</p><code>A040 &middot; A041 &middot; SC-KITCHEN</code></div>
-    <div class="cat"><span class="n">2 models</span><h4>Kitchen gadgets</h4><p>Peelers, mandoline slicers and small stainless / silicone kitchen tools</p><code>A042 &middot; A043</code></div>
-    <div class="cat"><span class="n">6 models</span><h4>Silicone mats</h4><p>Honeycomb, fibreglass and round trivets, table mats and drain mats</p><code>A044 &middot; A045 &middot; A046 &middot; A047 &middot; A048 &middot; A049</code></div>
-    <div class="cat"><span class="n">7 models</span><h4>304 tableware</h4><p>Serving spoons, slotted spoons, cake servers, tea spoons and forks</p><code>A050 &middot; A051 &middot; A052 &middot; A053 &middot; A054 &middot; A055 &hellip;</code></div>
-    <div class="cat"><span class="n">1 model</span><h4>Accessories</h4><p>Additional lines made to the same in-house process</p><code>RU01-FIX</code></div></div>
-
-  <div class="cta-row" style="margin-top:24px">
-    <a class="btn" href="/b2b/">Browse the catalogue — model list with specifications</a>
-    <span class="fine" style="align-self:center">All 51 models, grouped by family, with steel,
-      packing and MOQ where we publish them.</span>
+  <div class="section-head">
+    <p class="eyebrow">Products</p>
+    <h2>Product range</h2>
+    <p class="sub">51 active models across the categories below. Full specification sheets are
+      available on request.</p>
   </div>
+  <div class="cats">
+    <a class="cat" href="/b2b/products/folding-knives/"><span class="n">24 models</span><h4>Folding knives</h4><p>Liner lock and frame lock folding knives in G10 or wood</p><code>001 &middot; A010 &middot; A011 &middot; A012 &middot; A013 &middot; A014 &hellip;</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/fixed-blade-knives/"><span class="n">3 models</span><h4>Fixed-blade knives</h4><p>Fixed-blade utility and kitchen designs</p><code>A028 &middot; KH-002 &middot; KH-004</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/kitchen-knives/"><span class="n">5 models</span><h4>Kitchen knives</h4><p>Chef, santoku, utility and paring knives in 5Cr15MoV / 440C</p><code>A036 &middot; A037 &middot; A038 &middot; A057 &middot; KH-003</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/shears-scissors/"><span class="n">3 models</span><h4>Shears &amp; scissors</h4><p>German-type kitchen shears and poultry shears</p><code>A040 &middot; A041 &middot; SC-KITCHEN</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/kitchen-gadgets/"><span class="n">2 models</span><h4>Kitchen gadgets</h4><p>Peelers, mandoline slicers and small stainless / silicone kitchen tools</p><code>A042 &middot; A043</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/silicone-mats/"><span class="n">6 models</span><h4>Silicone mats</h4><p>Honeycomb, fibreglass and round trivets, table mats and drain mats</p><code>A044 &middot; A045 &middot; A046 &middot; A047 &middot; A048 &middot; A049</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/products/tableware-304/"><span class="n">7 models</span><h4>304 tableware</h4><p>Serving spoons, slotted spoons, cake servers, tea spoons and forks</p><code>A050 &middot; A051 &middot; A052 &middot; A053 &middot; A054 &middot; A055 &hellip;</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+    <a class="cat" href="/b2b/"><span class="n">1 model</span><h4>Accessories</h4><p>Additional lines made to the same in-house process</p><code>RU01-FIX</code><span class="cat-go">View family <span aria-hidden="true">&rarr;</span></span></a>
+  </div>
+  <div class="cta-row">
+    <a class="btn" href="/b2b/">Browse the catalogue &mdash; model list with specifications</a>
+    <span class="fine">All 51 models, grouped by family, with steel, packing and MOQ where we publish them.</span>
+  </div>
+</section>
 
-  <h3 class="gap">Lead models — full specification</h3>
-  <p class="lead-intro">The specification table below is the full public data set for eight lead models: four folding and fixed-blade
+<section class="band" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Product photos</p>
+      <h2>Product gallery</h2>
+      <p class="sub">Photographed on our own bench &mdash; the knives, tools and mats we run most often.
+        Specifications for any item on request; your logo and packaging from 500 pcs. Every photo with its
+        reference code is in the <a href="Wiliheng-Product-Catalogue.pdf" download>PDF catalogue</a>.</p>
+    </div>
+    <div class="photo-grid">
+      <figure class="photo">
+        <img src="assets/products/W-3136.jpg" alt="Folding pocket knife — green handle · W-3136" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Folding pocket knife — green handle · W-3136</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-4255.jpg" alt="Hunting knife with sheath · W-4255" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Hunting knife with sheath · W-4255</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-2705.jpg" alt="8-inch chef's knife · W-2705" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>8-inch chef's knife · W-2705</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-1353.jpg" alt="Damascus pattern chef's knife — blue handle · W-1353" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Damascus pattern chef's knife — blue handle · W-1353</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-1024.jpg" alt="Kitchen shears · W-1024" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Kitchen shears · W-1024</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-1787.jpg" alt="Steak knife set in wooden gift box — dark handles · W-1787" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Steak knife set in wooden gift box — dark handles · W-1787</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-2676.jpg" alt="Hand-held knife sharpener · W-2676" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Hand-held knife sharpener · W-2676</figcaption>
+      </figure>
+      <figure class="photo">
+        <img src="assets/products/W-2345.jpg" alt="Clad steel frying pan · W-2345" loading="lazy" width="900" height="900" decoding="async">
+        <figcaption>Clad steel frying pan · W-2345</figcaption>
+      </figure>
+    </div>
+    <div class="cta-row">
+      <a class="btn ghost" href="/b2b/photos/">See all 94 photos with reference codes</a>
+      <a class="btn ghost" href="Wiliheng-Product-Catalogue.pdf" download>Download the product catalogue (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="specs">
+  <div class="section-head">
+    <p class="eyebrow">Specifications</p>
+    <h2 id="specs-title">Lead models &mdash; full specification</h2>
+    <p class="lead-intro">The specification table below is the full public data set for eight lead models: four folding and fixed-blade
 knives (KH-001, KH-002, KH-003, KH-004) plus four models from the RU01, SC and US01 series. The table lists
 blade and overall length in millimetres and inches, the steel grade with the AISI or EN equivalent, target
 hardness in HRC, net weight, packing and MOQ. For example, KH-002 uses 440C (EN 1.4125) at 56±2 HRC and ships in
 a colour box with sheath, and KH-004 uses D2 (EN 1.2379) at 58±2 HRC. Six steel grades are in production —
 5Cr15MoV, 420J2, 9Cr18MoV, 440C, 14C28N and D2 — and each grade's hardness band is published on the /steels/
 page. Specification sheets for the remaining models are issued per model on request.</p>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>SKU</th><th>Model</th><th>Size (mm / in)</th><th>Steel (AISI / EN)</th><th>HRC</th><th>Net wt</th><th>Packing</th><th>MOQ*</th></tr></thead>
-      <tbody><tr><td><b>KH-001</b></td><td>Folding knife — outdoor liner lock</td><td>Blade 90 mm (3.5 in) / OAL 210 mm (8.3 in)</td><td>5Cr15MoV (EN 1.4116)</td><td class="hrc">52±2</td><td>145 g</td><td>Colour box + blister</td><td>500</td></tr>
-      <tr><td><b>KH-002</b></td><td>Hunting knife — fixed blade</td><td>Blade 120 mm (4.7 in) / OAL 245 mm (9.6 in)</td><td>440C (EN 1.4125)</td><td class="hrc">56±2</td><td>230 g</td><td>Colour box + sheath</td><td>500</td></tr>
-      <tr><td><b>KH-003</b></td><td>Chef&#x27;s knife — 8 inch</td><td>Blade 200 mm (7.9 in)</td><td>5Cr15MoV (EN 1.4116)</td><td class="hrc">54±2</td><td>210 g</td><td>Colour box</td><td>500</td></tr>
-      <tr><td><b>KH-004</b></td><td>Tactical fixed blade</td><td>Blade 150 mm (5.9 in)</td><td>D2 (EN 1.2379)</td><td class="hrc">58±2</td><td>320 g</td><td>Colour box + sheath</td><td>500</td></tr>
-      <tr><td><b>RU01-FIX</b></td><td>Repair and rework — RU01</td><td>Blade 240 mm (9.4 in) / net weight 160 g</td><td>9Cr18MoV (AISI 440B range)</td><td class="hrc">60±1</td><td></td><td>Bulk</td><td>500*</td></tr>
-      <tr><td><b>RU01-FOLD</b></td><td>Folding knife — RU01 series</td><td>OAL 240 mm (9.4 in) / net weight 160 g</td><td>14C28N (Sandvik)</td><td class="hrc">60±1</td><td></td><td>Standard packing</td><td>500*</td></tr>
-      <tr><td><b>SC-KITCHEN</b></td><td>Kitchen shears — CozyKitchen</td><td>230 mm (9.1 in) / net weight 127 g</td><td>420J2 (PP+TPR handle)</td><td class="hrc"></td><td></td><td>Blister card + poly bag, 10 pcs per bundle</td><td>5000</td></tr>
-      <tr><td><b>US01-FOLD</b></td><td>Folding knife — US01</td><td>OAL 156 mm (6.1 in) / packed 156x20x12 mm / 100 g</td><td>9Cr stainless (lock bar HRC 56-58)</td><td class="hrc">56-58</td><td></td><td>Colour box</td><td>500*</td></tr></tbody>
+  </div>
+  <div class="table-wrap spec-wrap" tabindex="0" role="region" aria-labelledby="specs-title">
+    <table class="spec-table">
+      <caption class="visually-hidden">Lead models &mdash; full specification</caption>
+      <thead><tr><th scope="col">SKU</th><th scope="col">Model</th><th scope="col">Size (mm / in)</th><th scope="col">Steel (AISI / EN)</th><th scope="col">HRC</th><th scope="col">Net wt</th><th scope="col">Packing</th><th scope="col">MOQ*</th></tr></thead>
+      <tbody>
+      <tr><th scope="row"><b>KH-001</b></th><td data-label="Model">Folding knife — outdoor liner lock</td><td data-label="Size (mm / in)">Blade 90 mm (3.5 in) / OAL 210 mm (8.3 in)</td><td data-label="Steel (AISI / EN)">5Cr15MoV (EN 1.4116)</td><td data-label="HRC">52±2</td><td data-label="Net wt">145 g</td><td data-label="Packing">Colour box + blister</td><td data-label="MOQ*">500</td></tr>
+      <tr><th scope="row"><b>KH-002</b></th><td data-label="Model">Hunting knife — fixed blade</td><td data-label="Size (mm / in)">Blade 120 mm (4.7 in) / OAL 245 mm (9.6 in)</td><td data-label="Steel (AISI / EN)">440C (EN 1.4125)</td><td data-label="HRC">56±2</td><td data-label="Net wt">230 g</td><td data-label="Packing">Colour box + sheath</td><td data-label="MOQ*">500</td></tr>
+      <tr><th scope="row"><b>KH-003</b></th><td data-label="Model">Chef&#x27;s knife — 8 inch</td><td data-label="Size (mm / in)">Blade 200 mm (7.9 in)</td><td data-label="Steel (AISI / EN)">5Cr15MoV (EN 1.4116)</td><td data-label="HRC">54±2</td><td data-label="Net wt">210 g</td><td data-label="Packing">Colour box</td><td data-label="MOQ*">500</td></tr>
+      <tr><th scope="row"><b>KH-004</b></th><td data-label="Model">Tactical fixed blade</td><td data-label="Size (mm / in)">Blade 150 mm (5.9 in)</td><td data-label="Steel (AISI / EN)">D2 (EN 1.2379)</td><td data-label="HRC">58±2</td><td data-label="Net wt">320 g</td><td data-label="Packing">Colour box + sheath</td><td data-label="MOQ*">500</td></tr>
+      <tr><th scope="row"><b>RU01-FIX</b></th><td data-label="Model">Repair and rework — RU01</td><td data-label="Size (mm / in)">Blade 240 mm (9.4 in) / net weight 160 g</td><td data-label="Steel (AISI / EN)">9Cr18MoV (AISI 440B range)</td><td data-label="HRC">60±1</td><td data-label="Net wt">&mdash;</td><td data-label="Packing">Bulk</td><td data-label="MOQ*">500*</td></tr>
+      <tr><th scope="row"><b>RU01-FOLD</b></th><td data-label="Model">Folding knife — RU01 series</td><td data-label="Size (mm / in)">OAL 240 mm (9.4 in) / net weight 160 g</td><td data-label="Steel (AISI / EN)">14C28N (Sandvik)</td><td data-label="HRC">60±1</td><td data-label="Net wt">&mdash;</td><td data-label="Packing">Standard packing</td><td data-label="MOQ*">500*</td></tr>
+      <tr><th scope="row"><b>SC-KITCHEN</b></th><td data-label="Model">Kitchen shears — CozyKitchen</td><td data-label="Size (mm / in)">230 mm (9.1 in) / net weight 127 g</td><td data-label="Steel (AISI / EN)">420J2 (PP+TPR handle)</td><td data-label="HRC">&mdash;</td><td data-label="Net wt">&mdash;</td><td data-label="Packing">Blister card + poly bag, 10 pcs per bundle</td><td data-label="MOQ*">5000</td></tr>
+      <tr><th scope="row"><b>US01-FOLD</b></th><td data-label="Model">Folding knife — US01</td><td data-label="Size (mm / in)">OAL 156 mm (6.1 in) / packed 156x20x12 mm / 100 g</td><td data-label="Steel (AISI / EN)">9Cr stainless (lock bar HRC 56-58)</td><td data-label="HRC">56-58</td><td data-label="Net wt">&mdash;</td><td data-label="Packing">Colour box</td><td data-label="MOQ*">500*</td></tr>
+      </tbody>
     </table>
   </div>
   <p class="fine">* Standard MOQ is 500 pcs per model. Figures marked with an asterisk are below that
@@ -291,151 +391,33 @@ page. Specification sheets for the remaining models are issued per model on requ
     <a href="/steels/">the full grade list is here</a>.</p>
   <p class="fine">Other models: steel, hardness and carton data are issued per model while we
     finalise the printed catalogue.</p>
-
-  <h3 class="gap" id="gallery">Product gallery</h3>
-  <p class="sub">Photographed on our own bench — the knives, tools and mats we run most often.
-    Specifications for any item on request; your logo and packaging from 500 pcs.
-    <a href="Wiliheng-Product-Catalogue.pdf" target="_blank" rel="noopener">Every photo with its reference code is in the PDF catalogue</a>.</p>
-    <details class="pgroup" open><summary><span class="pg-name">Chef&#x27;s knives — Damascus</span><span class="pg-count">4 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1353.jpg" alt="Damascus pattern chef&#x27;s knife — blue handle · W-1353" loading="lazy" width="900" height="900"></div><span>Damascus pattern chef&#x27;s knife — blue handle · W-1353</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1768.jpg" alt="Damascus pattern chef&#x27;s knife — wood handle · W-1768" loading="lazy" width="900" height="900"></div><span>Damascus pattern chef&#x27;s knife — wood handle · W-1768</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4453.jpg" alt="Damascus pattern chef&#x27;s knife — black handle · W-4453" loading="lazy" width="900" height="900"></div><span>Damascus pattern chef&#x27;s knife — black handle · W-4453</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5903.jpg" alt="Damascus pattern chef&#x27;s knife — black handle · W-5903" loading="lazy" width="900" height="900"></div><span>Damascus pattern chef&#x27;s knife — black handle · W-5903</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Chef&#x27;s knives</span><span class="pg-count">13 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2705.jpg" alt="8-inch chef&#x27;s knife · W-2705" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-2705</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2735.jpg" alt="Chef&#x27;s knife — green handle · W-2735" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife — green handle · W-2735</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3625.jpg" alt="8-inch chef&#x27;s knife · W-3625" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-3625</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4357.jpg" alt="8-inch chef&#x27;s knife · W-4357" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-4357</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4958.jpg" alt="Chef&#x27;s knife — wood handle · W-4958" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife — wood handle · W-4958</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5515.jpg" alt="Chef&#x27;s knife — green handle · W-5515" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife — green handle · W-5515</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-8157.jpg" alt="8-inch chef&#x27;s knife · W-8157" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-8157</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-8248.jpg" alt="Chef&#x27;s knife — black handle · W-8248" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife — black handle · W-8248</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-8532.jpg" alt="8-inch chef&#x27;s knife · W-8532" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-8532</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9155.jpg" alt="Chef&#x27;s knife — pearl white handle · W-9155" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife — pearl white handle · W-9155</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9182.jpg" alt="8-inch chef&#x27;s knife · W-9182" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-9182</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9281.jpg" alt="8-inch chef&#x27;s knife · W-9281" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-9281</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9682.jpg" alt="8-inch chef&#x27;s knife · W-9682" loading="lazy" width="900" height="900"></div><span>8-inch chef&#x27;s knife · W-9682</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Steak knife sets</span><span class="pg-count">6 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1787.jpg" alt="Steak knife set in wooden gift box — dark handles · W-1787" loading="lazy" width="900" height="900"></div><span>Steak knife set in wooden gift box — dark handles · W-1787</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2352.jpg" alt="Steak knife set in wooden gift box — red handles · W-2352" loading="lazy" width="900" height="900"></div><span>Steak knife set in wooden gift box — red handles · W-2352</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4731.jpg" alt="Steak knife set · W-4731" loading="lazy" width="900" height="900"></div><span>Steak knife set · W-4731</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4939.jpg" alt="Steak knife set in wooden gift box — red wood handles · W-4939" loading="lazy" width="900" height="900"></div><span>Steak knife set in wooden gift box — red wood handles · W-4939</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5217.jpg" alt="Steak knife set in wooden gift box — dark handles · W-5217" loading="lazy" width="900" height="900"></div><span>Steak knife set in wooden gift box — dark handles · W-5217</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7575.jpg" alt="Steak knife set in wooden gift box — dark handles · W-7575" loading="lazy" width="900" height="900"></div><span>Steak knife set in wooden gift box — dark handles · W-7575</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Knife sets, blocks &amp; racks</span><span class="pg-count">10 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1391.jpg" alt="Knife set in a gift box · W-1391" loading="lazy" width="900" height="900"></div><span>Knife set in a gift box · W-1391</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3711.jpg" alt="Paring knife in a gift box · W-3711" loading="lazy" width="900" height="900"></div><span>Paring knife in a gift box · W-3711</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3718.jpg" alt="Knife rack set with knives and forks · W-3718" loading="lazy" width="900" height="900"></div><span>Knife rack set with knives and forks · W-3718</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6622.jpg" alt="Kitchen utensil set with knives · W-6622" loading="lazy" width="900" height="900"></div><span>Kitchen utensil set with knives · W-6622</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6878.jpg" alt="Knife set in a gift box with EVA holder · W-6878" loading="lazy" width="900" height="900"></div><span>Knife set in a gift box with EVA holder · W-6878</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7351.jpg" alt="Knife set in a gift box · W-7351" loading="lazy" width="900" height="900"></div><span>Knife set in a gift box · W-7351</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7868.jpg" alt="Knife set · W-7868" loading="lazy" width="900" height="900"></div><span>Knife set · W-7868</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-8943.jpg" alt="Rotating knife stand set · W-8943" loading="lazy" width="900" height="900"></div><span>Rotating knife stand set · W-8943</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9157.jpg" alt="Kitchen knife block set · W-9157" loading="lazy" width="900" height="900"></div><span>Kitchen knife block set · W-9157</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9852.jpg" alt="Kitchen knife block set with scissors · W-9852" loading="lazy" width="900" height="900"></div><span>Kitchen knife block set with scissors · W-9852</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Chopping boards</span><span class="pg-count">2 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6641.jpg" alt="Chopping board set · W-6641" loading="lazy" width="900" height="900"></div><span>Chopping board set · W-6641</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9417.jpg" alt="Chopping board set · W-9417" loading="lazy" width="900" height="900"></div><span>Chopping board set · W-9417</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Knife sharpeners</span><span class="pg-count">4 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2676.jpg" alt="Hand-held knife sharpener · W-2676" loading="lazy" width="900" height="900"></div><span>Hand-held knife sharpener · W-2676</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3726.jpg" alt="Hand-held knife sharpener · W-3726" loading="lazy" width="900" height="900"></div><span>Hand-held knife sharpener · W-3726</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5510.jpg" alt="Hand-held knife sharpener · W-5510" loading="lazy" width="900" height="900"></div><span>Hand-held knife sharpener · W-5510</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7609.jpg" alt="Hand-held knife sharpener · W-7609" loading="lazy" width="900" height="900"></div><span>Hand-held knife sharpener · W-7609</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Folding, hunting &amp; pocket knives</span><span class="pg-count">20 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2329.jpg" alt="Pocket knife · W-2329" loading="lazy" width="900" height="900"></div><span>Pocket knife · W-2329</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2343.jpg" alt="Folding knife · W-2343" loading="lazy" width="900" height="900"></div><span>Folding knife · W-2343</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2385.jpg" alt="Folding knife · W-2385" loading="lazy" width="900" height="900"></div><span>Folding knife · W-2385</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3136.jpg" alt="Folding pocket knife — green handle · W-3136" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — green handle · W-3136</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3167.jpg" alt="Pocket knife · W-3167" loading="lazy" width="900" height="900"></div><span>Pocket knife · W-3167</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3271.jpg" alt="Folding pocket knife — silver handle · W-3271" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — silver handle · W-3271</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4182.jpg" alt="Folding pocket knife — green handle · W-4182" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — green handle · W-4182</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4193.jpg" alt="Pocket knife · W-4193" loading="lazy" width="900" height="900"></div><span>Pocket knife · W-4193</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4255.jpg" alt="Hunting knife with sheath · W-4255" loading="lazy" width="900" height="900"></div><span>Hunting knife with sheath · W-4255</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4301.jpg" alt="Hunting knife with sheath · W-4301" loading="lazy" width="900" height="900"></div><span>Hunting knife with sheath · W-4301</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5049.jpg" alt="Folding knife · W-5049" loading="lazy" width="900" height="900"></div><span>Folding knife · W-5049</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5081.jpg" alt="Hunting knife with sheath · W-5081" loading="lazy" width="900" height="900"></div><span>Hunting knife with sheath · W-5081</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5534.jpg" alt="Folding pocket knife — blue handle · W-5534" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — blue handle · W-5534</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6219.jpg" alt="Folding pocket knife — silver handle · W-6219" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — silver handle · W-6219</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6680.jpg" alt="Folding pocket knife — black handle · W-6680" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — black handle · W-6680</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6883.jpg" alt="Folding pocket knife — purple handle · W-6883" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — purple handle · W-6883</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7909.jpg" alt="Folding pocket knife — silver handle · W-7909" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — silver handle · W-7909</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9011.jpg" alt="Folding pocket knife — silver handle · W-9011" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — silver handle · W-9011</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9165.jpg" alt="Folding pocket knife · W-9165" loading="lazy" width="900" height="900"></div><span>Folding pocket knife · W-9165</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9856.jpg" alt="Folding pocket knife — green handle · W-9856" loading="lazy" width="900" height="900"></div><span>Folding pocket knife — green handle · W-9856</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Kitchen knives</span><span class="pg-count">5 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5585.jpg" alt="Bread knife · W-5585" loading="lazy" width="900" height="900"></div><span>Bread knife · W-5585</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5762.jpg" alt="Boning knife · W-5762" loading="lazy" width="900" height="900"></div><span>Boning knife · W-5762</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7433.jpg" alt="Carving / meat knife · W-7433" loading="lazy" width="900" height="900"></div><span>Carving / meat knife · W-7433</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7938.jpg" alt="Utility knife · W-7938" loading="lazy" width="900" height="900"></div><span>Utility knife · W-7938</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-8781.jpg" alt="Chef&#x27;s knife · W-8781" loading="lazy" width="900" height="900"></div><span>Chef&#x27;s knife · W-8781</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Shears &amp; scissors</span><span class="pg-count">24 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1024.jpg" alt="Kitchen shears · W-1024" loading="lazy" width="900" height="900"></div><span>Kitchen shears · W-1024</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1234.jpg" alt="Aluminium-handle shears · W-1234" loading="lazy" width="900" height="900"></div><span>Aluminium-handle shears · W-1234</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-1885.jpg" alt="Kitchen multi-purpose shears · W-1885" loading="lazy" width="900" height="900"></div><span>Kitchen multi-purpose shears · W-1885</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2061.jpg" alt="Household scissors · W-2061" loading="lazy" width="900" height="900"></div><span>Household scissors · W-2061</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2324.jpg" alt="Household scissors · W-2324" loading="lazy" width="900" height="900"></div><span>Household scissors · W-2324</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2331.jpg" alt="Poultry shears · W-2331" loading="lazy" width="900" height="900"></div><span>Poultry shears · W-2331</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3023.jpg" alt="Kitchen shears · W-3023" loading="lazy" width="900" height="900"></div><span>Kitchen shears · W-3023</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3040.jpg" alt="Kitchen multi-purpose shears · W-3040" loading="lazy" width="900" height="900"></div><span>Kitchen multi-purpose shears · W-3040</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3054.jpg" alt="Household scissors · W-3054" loading="lazy" width="900" height="900"></div><span>Household scissors · W-3054</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-3124.jpg" alt="All-steel scissors · W-3124" loading="lazy" width="900" height="900"></div><span>All-steel scissors · W-3124</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4238.jpg" alt="Kitchen multi-purpose shears · W-4238" loading="lazy" width="900" height="900"></div><span>Kitchen multi-purpose shears · W-4238</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6099.jpg" alt="Five-layer multi-purpose shears · W-6099" loading="lazy" width="900" height="900"></div><span>Five-layer multi-purpose shears · W-6099</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6382.jpg" alt="Household scissors · W-6382" loading="lazy" width="900" height="900"></div><span>Household scissors · W-6382</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6406.jpg" alt="Kitchen multi-purpose shears · W-6406" loading="lazy" width="900" height="900"></div><span>Kitchen multi-purpose shears · W-6406</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6450.jpg" alt="BBQ shears · W-6450" loading="lazy" width="900" height="900"></div><span>BBQ shears · W-6450</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6811.jpg" alt="Decorative dragon &amp; phoenix scissors · W-6811" loading="lazy" width="900" height="900"></div><span>Decorative dragon &amp; phoenix scissors · W-6811</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6842.jpg" alt="BBQ shears · W-6842" loading="lazy" width="900" height="900"></div><span>BBQ shears · W-6842</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-6911.jpg" alt="Heavy-duty shears · W-6911" loading="lazy" width="900" height="900"></div><span>Heavy-duty shears · W-6911</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7053.jpg" alt="Stationery scissors · W-7053" loading="lazy" width="900" height="900"></div><span>Stationery scissors · W-7053</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7056.jpg" alt="Stationery scissors · W-7056" loading="lazy" width="900" height="900"></div><span>Stationery scissors · W-7056</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9033.jpg" alt="Office scissors · W-9033" loading="lazy" width="900" height="900"></div><span>Office scissors · W-9033</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9211.jpg" alt="Household scissors · W-9211" loading="lazy" width="900" height="900"></div><span>Household scissors · W-9211</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9318.jpg" alt="Stationery scissors · W-9318" loading="lazy" width="900" height="900"></div><span>Stationery scissors · W-9318</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-9499.jpg" alt="Heavy-duty shears · W-9499" loading="lazy" width="900" height="900"></div><span>Heavy-duty shears · W-9499</span></figure>
-    </div></details>
-    <details class="pgroup"><summary><span class="pg-name">Pots &amp; pans — clad steel</span><span class="pg-count">6 photos</span></summary>
-    <div class="gallery">
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2345.jpg" alt="Clad steel frying pan · W-2345" loading="lazy" width="900" height="900"></div><span>Clad steel frying pan · W-2345</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-2510.jpg" alt="Clad steel steamer pot · W-2510" loading="lazy" width="900" height="900"></div><span>Clad steel steamer pot · W-2510</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-4074.jpg" alt="316 stainless stock pot · W-4074" loading="lazy" width="900" height="900"></div><span>316 stainless stock pot · W-4074</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5784.jpg" alt="Clad steel saucepan · W-5784" loading="lazy" width="900" height="900"></div><span>Clad steel saucepan · W-5784</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-5824.jpg" alt="Clad steel sauté pan · W-5824" loading="lazy" width="900" height="900"></div><span>Clad steel sauté pan · W-5824</span></figure>
-      <figure class="pcard"><div class="ph"><img src="assets/products/W-7526.jpg" alt="Clad steel saucepan — wood handle — wood handle · W-7526" loading="lazy" width="900" height="900"></div><span>Clad steel saucepan — wood handle — wood handle · W-7526</span></figure>
-    </div></details>
-
-  <p class="fine" style="margin-top:18px">Want the whole thing in one file?
-    <a href="Wiliheng-Product-Catalogue.pdf" download>Download the product catalogue (PDF)</a>.</p>
 </section>
 
 <section class="band" id="oem">
   <div class="wrap">
-    <h2>How an order runs</h2>
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>How an order runs</h2>
+    </div>
     <div class="steps">
       <div class="step"><span>1</span><h4>You send the spec</h4><p>Models or photos, quantity, steel and handle preferences, branding requirements.</p></div>
       <div class="step"><span>2</span><h4>We quote &amp; sample</h4><p>Factory pricing within 24 hours, then samples of the actual production build for your approval.</p></div>
       <div class="step"><span>3</span><h4>Production in-house</h4><p>Blade, heat treatment, grinding, machining, finishing, assembly and QC on one site.</p></div>
       <div class="step"><span>4</span><h4>Packing &amp; shipping</h4><p>Your packaging or ours, carton data confirmed before shipment, FOB or your forwarder.</p></div>
     </div>
+
     <h3 class="gap" id="shipping">How are OEM knife orders packed and shipped from Yangjiang?</h3>
-    <p class="ship">FOB is the default shipping term for Wiliheng OEM and private-label knife orders. Goods travel
+    <dl class="term-list">
+      <div><dt>Shipping term</dt><dd>FOB</dd></div>
+      <div><dt>Stock models</dt><dd>20&ndash;30 days</dd></div>
+      <div><dt>OEM / private label</dt><dd>30&ndash;45 days after sample approval</dd></div>
+      <div><dt>Pre-production sample</dt><dd>about 1 week</dd></div>
+      <div><dt>Payment</dt><dd>30% deposit, 70% before shipment</dd></div>
+      <div><dt>Inspection</dt><dd>Third-party inspection before shipment</dd></div>
+    </dl>
+    <details class="more">
+      <summary>Read the full packing and shipping details</summary>
+      <p class="answer">FOB is the default shipping term for Wiliheng OEM and private-label knife orders. Goods travel
       with the buyer's forwarder or the factory's forwarder from the plant in Yangjiang, Guangdong.
       Packing follows the buyer's artwork or the factory's standard: colour box, colour box with
       blister, or colour box with protective cover. Barcodes and carton marks are applied as
@@ -446,45 +428,50 @@ page. Specification sheets for the remaining models are issued per model on requ
       Shipping documents are sent by email. Inspection by a third party can be arranged before
       shipment. Every quotation references the model's public W-#### code, so order, packing and
       invoice match.</p>
-    <p class="fine">Sample cost and lead time are quoted per project — we would rather give you a
+    </details>
+    <p class="fine">Sample cost and lead time are quoted per project &mdash; we would rather give you a
       real number than a marketing one.</p>
   </div>
 </section>
 
-<section class="band" id="faq">
+<section id="faq">
   <div class="wrap">
-    <h2>Common questions from buyers</h2>
-    <div class="faq">
-      <div class="faq">
-      <div class="qa">
-        <h3>Are you a knife factory in Yangjiang or a trading company?</h3>
-        <p>Yangjiang Wiliheng Knives Co., Ltd is a knife and kitchenware factory, not a trading company: the plant stands in Yangdong Industrial Park, Yangjiang, Guangdong, and the company has manufactured cutlery there since 2018. Production runs in-house across 43 recorded process steps — blade blanking, heat treatment in 2 annealing and 2 tempering furnaces, grinding on 10 water grinders and 5 vertical grinders, 20 CNC machining centres, finishing, assembly and QC — on 40 machines under one roof. Hardness is verified by Rockwell testing and recorded per batch, and all 51 active models are made on the same site. Buyers are welcome to visit the factory or book a third-party inspection, and a 15–20 minute live video walkthrough of the production floor is offered on request. Quotations follow within 24 hours on working days. Folding knives, fixed-blade knives, kitchen knives, shears, silicone mats and 304 tableware are all produced in this plant.</p>
-      </div>
-      <div class="qa">
-        <h3>What is the MOQ on a private-label knife order?</h3>
-        <p>The minimum order quantity at Wiliheng is 500 pieces per model for private-label and OEM knives. A first order of a single model at 500 pcs is normal; mixed assortments are accepted when total quantity reaches the same level. Production starts after a pre-production sample, which takes about one week, is approved. Lead time is 20–30 days for stock models and 30–45 days for OEM or private-label orders from sample approval, with a typical payment split of 30% deposit and 70% before shipment. Private label covers the buyer&#x27;s steel (5Cr15MoV, 440C or D2, among six grades in production), handle material, logo and packaging. Published hardness is 54–57 HRC for 5Cr15MoV, 56–58 HRC for 440C and 58–61 HRC for D2. Send the model list and quantities to receive factory pricing within 24 hours. Trial orders are accepted at this minimum: one model at 500 pcs is enough to start.</p>
-      </div>
-      <div class="qa">
-        <h3>Can you put our logo and packaging on the knives?</h3>
-        <p>Yes — Wiliheng runs private label and OEM branding from 500 pieces per model. The process is simple: 1) send the logo file and packaging artwork, 2) approve a pre-production sample that carries the logo and packaging, 3) production repeats the approved artwork. Logos are laser-engraved on the blade and the handle or applied by etching. Handles are supplied in wood, G10/FRN, die-cast or injection-moulded plastic, and blade finishes include stonewash, sandblast, titanium coating, etching and anodising. Packaging is produced to the buyer&#x27;s artwork: colour box, colour box with blister, or colour box with protective cover, including barcodes and carton marks. Each model carries a stable public code (W-####) that appears on the catalogue PDF and the photo gallery at wiliheng.com/b2b/photos/. Steel choice stays open within the six grades in production: 5Cr15MoV, 420J2, 9Cr18MoV, 440C, 14C28N (Sandvik 14C28N) and D2.</p>
-      </div>
-      <div class="qa">
-        <h3>Do you sell knives to consumers or only to importers and distributors?</h3>
-        <p>Wiliheng supplies three B2B customer types: 1) importers, 2) wholesalers and distributors, 3) private-label brand owners. The factory does not sell to retail consumers and does not ship single units, and orders below the minimum of 500 pieces per model are not accepted; mixed-model orders are counted on total quantity. Prices are quoted per enquiry, because the unit price depends on steel, handle, quantity and packaging. The company&#x27;s own markets are the United States, Germany and the European Union, and sales are handled in English and German; the website publishes B2B landing pages in 16 languages, including German, French, Spanish, Italian, Dutch, Polish, Arabic and Turkish. Orders are quoted FOB, shipped with the buyer&#x27;s forwarder or the factory&#x27;s forwarder, with packing list and carton data confirmed before the goods leave China. Payment is normally 30% deposit and 70% before shipment.</p>
-      </div>
-      <div class="qa">
-        <h3>How do you quote an OEM knife order and ship it?</h3>
-        <p>An OEM quotation from Wiliheng takes one working day. First, the buyer sends models or photos, quantities, steel and handle preferences, plus branding and packaging requirements. Second, a costed factory quotation is returned within 24 hours, followed by samples of the actual production build; a pre-production sample takes about one week. Finally, production starts after sample approval — stock models ship in 20–30 days and OEM or private-label orders in 30–45 days. Orders are quoted FOB and shipped with the buyer&#x27;s forwarder or the factory&#x27;s forwarder, with packing list and carton data confirmed before the goods leave. Typical payment is 30% deposit with 70% before shipment. Every quotation uses the model&#x27;s public W-#### code, the steel grade (5Cr15MoV, 420J2, 9Cr18MoV, 440C, 14C28N or D2) and its published hardness range, so the written quote and the production order match.</p>
-      </div>
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>Common questions from buyers</h2>
     </div>
+    <div class="faq">
+      <details class="qa" open>
+        <summary><h3>Are you a knife factory in Yangjiang or a trading company?</h3></summary>
+        <p>Yangjiang Wiliheng Knives Co., Ltd is a knife and kitchenware factory, not a trading company: the plant stands in Yangdong Industrial Park, Yangjiang, Guangdong, and the company has manufactured cutlery there since 2018. Production runs in-house across 43 recorded process steps — blade blanking, heat treatment in 2 annealing and 2 tempering furnaces, grinding on 10 water grinders and 5 vertical grinders, 20 CNC machining centres, finishing, assembly and QC — on 40 machines under one roof. Hardness is verified by Rockwell testing and recorded per batch, and all 51 active models are made on the same site. Buyers are welcome to visit the factory or book a third-party inspection, and a 15–20 minute live video walkthrough of the production floor is offered on request. Quotations follow within 24 hours on working days. Folding knives, fixed-blade knives, kitchen knives, shears, silicone mats and 304 tableware are all produced in this plant.</p>
+      </details>
+      <details class="qa">
+        <summary><h3>What is the MOQ on a private-label knife order?</h3></summary>
+        <p>The minimum order quantity at Wiliheng is 500 pieces per model for private-label and OEM knives. A first order of a single model at 500 pcs is normal; mixed assortments are accepted when total quantity reaches the same level. Production starts after a pre-production sample, which takes about one week, is approved. Lead time is 20–30 days for stock models and 30–45 days for OEM or private-label orders from sample approval, with a typical payment split of 30% deposit and 70% before shipment. Private label covers the buyer&#x27;s steel (5Cr15MoV, 440C or D2, among six grades in production), handle material, logo and packaging. Published hardness is 54–57 HRC for 5Cr15MoV, 56–58 HRC for 440C and 58–61 HRC for D2. Send the model list and quantities to receive factory pricing within 24 hours. Trial orders are accepted at this minimum: one model at 500 pcs is enough to start.</p>
+      </details>
+      <details class="qa">
+        <summary><h3>Can you put our logo and packaging on the knives?</h3></summary>
+        <p>Yes — Wiliheng runs private label and OEM branding from 500 pieces per model. The process is simple: 1) send the logo file and packaging artwork, 2) approve a pre-production sample that carries the logo and packaging, 3) production repeats the approved artwork. Logos are laser-engraved on the blade and the handle or applied by etching. Handles are supplied in wood, G10/FRN, die-cast or injection-moulded plastic, and blade finishes include stonewash, sandblast, titanium coating, etching and anodising. Packaging is produced to the buyer&#x27;s artwork: colour box, colour box with blister, or colour box with protective cover, including barcodes and carton marks. Each model carries a stable public code (W-####) that appears on the catalogue PDF and the photo gallery at wiliheng.com/b2b/photos/. Steel choice stays open within the six grades in production: 5Cr15MoV, 420J2, 9Cr18MoV, 440C, 14C28N (Sandvik 14C28N) and D2.</p>
+      </details>
+      <details class="qa">
+        <summary><h3>Do you sell knives to consumers or only to importers and distributors?</h3></summary>
+        <p>Wiliheng supplies three B2B customer types: 1) importers, 2) wholesalers and distributors, 3) private-label brand owners. The factory does not sell to retail consumers and does not ship single units, and orders below the minimum of 500 pieces per model are not accepted; mixed-model orders are counted on total quantity. Prices are quoted per enquiry, because the unit price depends on steel, handle, quantity and packaging. The company&#x27;s own markets are the United States, Germany and the European Union, and sales are handled in English and German; the website publishes B2B landing pages in 16 languages, including German, French, Spanish, Italian, Dutch, Polish, Arabic and Turkish. Orders are quoted FOB, shipped with the buyer&#x27;s forwarder or the factory&#x27;s forwarder, with packing list and carton data confirmed before the goods leave China. Payment is normally 30% deposit and 70% before shipment.</p>
+      </details>
+      <details class="qa">
+        <summary><h3>How do you quote an OEM knife order and ship it?</h3></summary>
+        <p>An OEM quotation from Wiliheng takes one working day. First, the buyer sends models or photos, quantities, steel and handle preferences, plus branding and packaging requirements. Second, a costed factory quotation is returned within 24 hours, followed by samples of the actual production build; a pre-production sample takes about one week. Finally, production starts after sample approval — stock models ship in 20–30 days and OEM or private-label orders in 30–45 days. Orders are quoted FOB and shipped with the buyer&#x27;s forwarder or the factory&#x27;s forwarder, with packing list and carton data confirmed before the goods leave. Typical payment is 30% deposit with 70% before shipment. Every quotation uses the model&#x27;s public W-#### code, the steel grade (5Cr15MoV, 420J2, 9Cr18MoV, 440C, 14C28N or D2) and its published hardness range, so the written quote and the production order match.</p>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="contact">
-  <div class="contact">
+<section class="contact-band" id="contact">
+  <div class="wrap contact-grid">
     <div>
+      <p class="eyebrow eyebrow-light">Contact</p>
       <h2>Get in touch</h2>
+      <p class="sub">Tell us the models and quantities you are considering. You will get factory
+        pricing, packaging details and the matching spec sheets.</p>
       <ul class="contact-list">
         <li><b>Email</b> <a href="mailto:sales@wiliheng.com">sales@wiliheng.com</a></li>
         <li><b>WhatsApp</b> <a href="https://wa.me/8618124886695" target="_blank" rel="noopener">+86 181-2488-6695</a></li>
@@ -493,12 +480,15 @@ page. Specification sheets for the remaining models are issued per model on requ
     </div>
     <div class="contact-cta">
       <p class="big">Ready to compare prices?</p>
-      <a class="btn" href="mailto:sales@wiliheng.com?subject=Wholesale%20enquiry%20%E2%80%94%20models%20%26%20quantities">Send your RFQ</a>
-      <a class="btn ghost" href="Wiliheng-Knives-Line-Card.pdf" download>Download line card (PDF)</a>
+      <a class="btn light" href="mailto:sales@wiliheng.com?subject=Wholesale%20enquiry%20%E2%80%94%20models%20%26%20quantities">Send your RFQ</a>
+      <a class="btn on-dark" href="Wiliheng-Knives-Line-Card.pdf" download>Download line card (PDF)</a>
       <p class="fine">B2B enquiries only. We reply to every enquiry within 24 hours.</p>
     </div>
   </div>
-  <p class="sub contact-answer">Yangjiang Wiliheng Knives Co., Ltd is a knife and kitchenware factory in Yangjiang, Guangdong, that
+  <div class="wrap">
+    <details class="more more-dark">
+      <summary>More about working with us</summary>
+      <p class="answer">Yangjiang Wiliheng Knives Co., Ltd is a knife and kitchenware factory in Yangjiang, Guangdong, that
 quotes OEM and wholesale orders directly from the plant. Send the model codes (KH-001 to KH-004 or any
 W-#### catalogue code), quantities, steel and handle preference, logo files and packaging artwork by
 email to sales@wiliheng.com or by WhatsApp to +86 181-2488-6695. Factory pricing, packaging details and
@@ -507,26 +497,51 @@ is 500 pieces per model, trial orders on one model are accepted, and a plant vis
 inspection can be arranged before shipment. The factory is located in Yangdong Industrial Park,
 Yangjiang, and the full catalogue of 51 models is available as a PDF. Trade enquiries only:
 Wiliheng supplies importers, wholesalers, distributors and private-label brands, not retail consumers.</p>
+    </details>
+  </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap foot">
-    <p>&copy; 2026 Yangjiang Wiliheng Knives Co., Ltd &middot; OEM/ODM knife &amp; houseware manufacturer</p>
-    <p class="addr">Factory No. 2, Middle Section of Yudong Ninth Road, Yangdong Industrial Park, Yangjiang, Guangdong, China</p>
+    <div class="foot-brand">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-text"><b>Wiliheng Knives</b><i>Yangjiang &middot; China</i></span>
+      </a>
+      <p class="addr">Factory No. 2, Middle Section of Yudong Ninth Road, Yangdong Industrial Park, Yangjiang, Guangdong, China</p>
+      <p class="fine">Manufacturing in Yangjiang since 2018 &middot; Trade supply only &mdash; we sell to importers, distributors and brands.</p>
+    </div>
+    <nav class="foot-col" aria-label="Catalogue">
+      <p class="foot-title">Catalogue</p>
+      <ul>
+        <li><a href="/b2b/">B2B catalogue</a></li>
+        <li><a href="/b2b/photos/">Product photos</a></li>
+        <li><a href="/process/">43 process steps</a></li>
+        <li><a href="/steels/">Steel grades</a></li>
+        <li><a href="Wiliheng-Product-Catalogue.pdf" download>Product catalogue (PDF)</a></li>
+      </ul>
+    </nav>
+    <nav class="foot-col" aria-label="Other languages">
+      <p class="foot-title">Catalogue in other languages</p>
+      <ul class="langs">
+        <li><a href="/b2b/de/">Deutsch</a></li>
+        <li><a href="/b2b/es/">Español</a></li>
+        <li><a href="/b2b/fr/">Français</a></li>
+        <li><a href="/b2b/it/">Italiano</a></li>
+        <li><a href="/b2b/pt/">Português</a></li>
+        <li><a href="/b2b/nl/">Nederlands</a></li>
+        <li><a href="/b2b/pl/">Polski</a></li>
+        <li><a href="/b2b/ar/">العربية</a></li>
+        <li><a href="/b2b/ru/">Русский</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-legal">
+    <p class="fine">&copy; 2026 Yangjiang Wiliheng Knives Co., Ltd &middot; OEM/ODM knife &amp; houseware manufacturer</p>
     <p class="fine">Folders &middot; kitchen knives &middot; kitchen tools &middot; shears &middot; kitchen gadgets &middot; silicone mats &middot; 304 tableware</p>
-    <p class="fine">Manufacturing in Yangjiang since 2018 · Trade supply only — we sell to importers, distributors and brands.
-      <a href="privacy.html" style="color:#a9bac9">Privacy policy</a></p>
-    <p class="fine">Catalogue &amp; model specifications: <a href="/b2b/" style="color:#a9bac9">wiliheng.com/b2b</a></p>
-    <p class="fine">Our catalogue in other languages:
-      <a href="/b2b/de/" style="color:#a9bac9">Deutsch</a> &middot;
-      <a href="/b2b/es/" style="color:#a9bac9">Español</a> &middot;
-      <a href="/b2b/fr/" style="color:#a9bac9">Français</a> &middot;
-      <a href="/b2b/it/" style="color:#a9bac9">Italiano</a> &middot;
-      <a href="/b2b/pt/" style="color:#a9bac9">Português</a> &middot;
-      <a href="/b2b/nl/" style="color:#a9bac9">Nederlands</a> &middot;
-      <a href="/b2b/pl/" style="color:#a9bac9">Polski</a> &middot;
-      <a href="/b2b/ar/" style="color:#a9bac9">العربية</a> &middot;
-      <a href="/b2b/ru/" style="color:#a9bac9">Русский</a></p>
+    <p class="fine"><a href="privacy.html">Privacy policy</a> &middot; <a href="/b2b/">wiliheng.com/b2b</a></p>
   </div>
 </footer>
 
@@ -545,6 +560,27 @@ Wiliheng supplies importers, wholesalers, distributors and private-label brands,
   [].forEach.call(document.querySelectorAll('#nav a'),function(a){
     a.addEventListener('click',function(){set(false);});
   });
+})();
+</script>
+<script>
+/* Modern Web Guidance: hide the header while scrolling down, bring it back on scroll-up.
+   The CSS scroll-state query already does this where the "scrolled" descriptor is supported;
+   this small helper covers the rest (and older Chromium builds). Kept visible on focus / open menu. */
+(function(){
+  var bar=document.querySelector('.topbar');
+  if(!bar) return;
+  var lastY=Math.max(0,window.scrollY), ticking=false;
+  function update(){
+    var y=Math.max(0,Math.min(window.scrollY,document.documentElement.scrollHeight-window.innerHeight));
+    if(y!==lastY){
+      bar.classList.toggle('is-hidden', y>lastY && y>bar.offsetHeight && !bar.classList.contains('open'));
+      lastY=y;
+    }
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){
+    if(!ticking){ticking=true;requestAnimationFrame(update);}
+  },{passive:true});
 })();
 </script>
 
